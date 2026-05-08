@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+tenacity
+sentence-transformers
+transformers
+faiss-cpu
+rank_bm25
+whoosh
+pdfplumber
+nltk
+tqdm
+python-dotenv
+ragas
+datasets
+sentence-transformers

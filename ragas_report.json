@@ -1,0 +1,30 @@
+{
+  "metrics": [
+    {
+      "faithfulness": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "faithfulness": 1.0,
+      "context_recall": 0.0
+    }
+  ],
+  "results": [
+    {
+      "question": "What is artificial intelligence?",
+      "strategy": "dense",
+      "answer": "Artificial Intelligence (AI) is a technology that aims to simulate human cognitive functions and is designed for specific tasks [1]. AI systems are typically composed of several key components, including perception, reasoning, decision-making, learning, and communication. These components enable machines to interpret data from the environment, make decisions based on the data, improve their performance over time through learning, and interact with humans [2]. AI is transforming industries and everyday life through its ability to analyze data, make decisions, automate complex tasks, and enhance human capabilities [4].",
+      "ground_truth": "Artificial intelligence is the field of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence, such as learning, reasoning, and decision making.",
+      "latency_sec": 60.73,
+      "num_contexts": 5
+    },
+    {
+      "question": "Who is Ap cm",
+      "strategy": "dense",
+      "answer": "I don't know based on the provided documents as there is no mention of \"Ap cm\" in the contexts.",
+      "ground_truth": "Ap cm is nara chandrababu naidu.",
+      "latency_sec": 13.59,
+      "num_contexts": 5
+    }
+  ]
+}
